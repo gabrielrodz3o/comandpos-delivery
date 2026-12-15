@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
-import { StyleSheet, Text, View, useWindowDimensions } from "react-native";
+import { Image, StyleSheet, Text, View, useWindowDimensions } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { LinearGradient } from "expo-linear-gradient";
 import { StatusBar } from "expo-status-bar";
@@ -232,10 +232,7 @@ export function DeliveryIntro({
       <Animated.View
         style={[styles.words, { top: stageTop + markSize + 25 }, wordsStyle]}
       >
-        <View style={styles.brandRow}>
-          <Text style={styles.brand}>Comand</Text>
-          <Text style={[styles.brand, styles.brandAccent]}>POS</Text>
-        </View>
+        <Image source={require('../../../assets/comandpos-white.png')} accessibilityLabel="ComandPOS" resizeMode="contain" style={{ width: 202, height: 36, maxWidth: '100%' }} />
         <View style={styles.labelRow}>
           <View style={styles.labelLine} />
           <Text style={styles.label}>DELIVERY</Text>
